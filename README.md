@@ -3,8 +3,11 @@
 My Python practice from university courses: from the basics to OOP, iterators/generators,
 decorators, unit testing and data analysis with pandas.
 
-> 🤖 Looking for a bigger project? See my **[Study Tracker Telegram Bot](https://github.com/astanaera04-ai/telegram-bot)**
-> (aiogram 3, SQLite, tests, CI).
+> 🎓 The EDA below grew into a full machine-learning project:
+> **[student-performance-ml](https://github.com/astanaera04-ai/student-performance-ml)**: an early-warning model
+> with leakage-safe pipelines, model comparison, a fairness check, a FastAPI service and a Streamlit demo.
+>
+> 🤖 Also see my **[Study Tracker Telegram Bot](https://github.com/astanaera04-ai/telegram-bot)** (aiogram 3, SQLite, tests, CI).
 
 ## Highlights
 
